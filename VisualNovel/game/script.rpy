@@ -25,6 +25,7 @@ screen love_bar():
 
 label morning():
     "아침이 밝았다!!!"
+    "아아아"
     return 
 # 여기에서부터 게임이 시작합니다.
 label start:
